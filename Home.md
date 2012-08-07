@@ -70,16 +70,17 @@ Switching between languages is already a core functionality. Even the language s
 
 ### Vendors
 Will be tested against swiftmailer and various other available plugins soon to finalize the code.
+Not yet available in head.
 
 
 ## TODO:
-* Validator mode needs to be extended
-* Debugging mode needs to be extended
-* Vendors needs testing
-* Fast core
-* CLI core
-* Documentation
+* improve Validator mode
+* improve Debugging mode
+* improve Fast core
+* Vendors need propper testing
+* implement CLI core
+* write Documentation
 * Security testings
-* favicon.ico
-* Logo
+* PostgreSQL compatibility 
+* favicon.ico, Logo, Artwork and nice CSS Layout
 * Need testers and other people willing to contribute code and/or artwork
