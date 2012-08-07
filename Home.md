@@ -5,6 +5,9 @@ Sweany is a performance-orientated and programmer-friendly MVC framework for PHP
 The current downloadable version comes with a bb-code forum and a contact form, both implemented as plugins.
 These are shipped as examples as there is no documentation yet.
 
+## Screenshots
+* [Screenshots ](https://github.com/lockdoc/sweany/wiki/Screenshots)
+
 ## Requirements
 at least PHP 5.3.0
 
